@@ -1,4 +1,4 @@
-// IMPORTANTE: Mantén la primera línea "package com.tu.paquete" original de tu proyecto
+
 package com.example.seguridadhogariot
 
 import android.content.ContentValues
@@ -35,9 +35,9 @@ import java.security.MessageDigest
 import java.text.SimpleDateFormat
 import java.util.*
 
-// ============================================================================
+
 // 1. CAPA DE SEGURIDAD (ISO 27400 - Hash SHA-256 de credenciales)
-// ============================================================================
+
 object SecurityUtils {
     fun sha256(input: String): String {
         val bytes = MessageDigest.getInstance("SHA-256").digest(input.toByteArray())
@@ -45,9 +45,9 @@ object SecurityUtils {
     }
 }
 
-// ============================================================================
+
 // 2. CAPA DE ALMACENAMIENTO OFFLINE (SQLite nativo - Historial de Eventos)
-// ============================================================================
+
 data class EventoAlarma(val id: Int, val estado: String, val fechaHora: String)
 
 class AlarmaDbHelper(context: Context) : SQLiteOpenHelper(context, "SeguridadIoT.db", null, 1) {
@@ -90,9 +90,9 @@ class AlarmaDbHelper(context: Context) : SQLiteOpenHelper(context, "SeguridadIoT
     }
 }
 
-// ============================================================================
+
 // 3. CAPA DE COMUNICACIÓN HTTP CON ESP32 (192.168.4.1)
-// ============================================================================
+
 object Esp32Client {
     private const val BASE_URL = "http://192.168.4.1"
 
@@ -138,9 +138,9 @@ object Esp32Client {
     }
 }
 
-// ============================================================================
+
 // 4. INTERFAZ DE USUARIO (JETPACK COMPOSE)
-// ============================================================================
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

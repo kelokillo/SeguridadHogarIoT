@@ -1,7 +1,7 @@
 # Seguridad Hogar IoT - Aplicación Móvil Android + ESP32
 
 **Asignatura:** Aplicaciones Móviles para IoT (TI3V42) — INACAP Sede Temuco  
-**Estudiante:** Sebastián Valderrama Concha  
+**Estudiante:** Kalfukoyam Treuquil Calfumil, Sebastián Valderrama Concha  
 **Tecnologías:** Android Studio, Kotlin, Jetpack Compose, SQLite, ESP32 (Wi-Fi Access Point + Comunicación Serial UART)
 
 ---
